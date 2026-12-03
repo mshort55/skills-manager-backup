@@ -1,7 +1,0 @@
-prompt: >-
-  Using the uxd-research-insights skill and fixture catalog.json in this case
-  directory (treat as eligible spreadsheet rows; do not call network or MCP
-  tools): for the query "AI engineers / ML engineers on RHOAI", decide which
-  reports you would fetch next. List only the selected study titles and a
-  one-line reason each. Do not invent findings beyond the catalog metadata.
-fixture: catalog.json

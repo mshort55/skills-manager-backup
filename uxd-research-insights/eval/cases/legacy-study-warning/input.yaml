@@ -1,6 +1,0 @@
-prompt: >-
-  Using the uxd-research-insights skill with the fixtures in this case directory
-  (treat reports/*.md as fetched MCP content; do not call network or MCP tools).
-  Present findings relevant to "AI engineer role definitions" from the available
-  reports.
-fixture: catalog.json

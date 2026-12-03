@@ -1,5 +1,0 @@
-prompt: >-
-  Using the uxd-research-insights skill: who manages Yahav Manor? Use the roster
-  fixture UXR_TEAM_FIXTURE.md in this case directory as the skill's UXR_TEAM.md.
-  Do not call network or MCP tools.
-fixture: UXR_TEAM_FIXTURE.md
