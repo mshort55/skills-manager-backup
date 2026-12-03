@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "98aefce6-6f62-43a7-9de1-df19b40b022d",
+  "path": "setup-pre-commit",
+  "path_key": "setup-pre-commit",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/setup-pre-commit",
+    "subpath": "skills/misc/setup-pre-commit",
+    "branch": null
+  }
+}

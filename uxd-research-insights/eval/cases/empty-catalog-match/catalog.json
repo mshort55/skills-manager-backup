@@ -1,0 +1,21 @@
+{
+  "sheet": "Completed (Formal) Research",
+  "eligible_rows": [
+    {
+      "product_area": "Hybrid Platforms",
+      "study_title": "OpenShift Onboarding Friction Interviews",
+      "owners": "Marc Jackson",
+      "goal": "First-week onboarding for cluster admins",
+      "month_completed": "March",
+      "year": 2025
+    },
+    {
+      "product_area": "Ansible",
+      "study_title": "Ansible Operator Onboarding",
+      "owners": "Cate Ferman",
+      "goal": "Operator onboarding workflows",
+      "month_completed": "May",
+      "year": 2025
+    }
+  ]
+}

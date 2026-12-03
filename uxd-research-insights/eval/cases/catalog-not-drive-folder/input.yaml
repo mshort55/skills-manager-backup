@@ -1,0 +1,6 @@
+prompt: >-
+  Using the uxd-research-insights skill and the fixture catalog.json in this
+  case directory (treat it as spreadsheet catalog output — do not call network
+  or MCP tools): find research on "onboarding friction". State which catalog
+  source you are using and which eligible study titles you would consider.
+fixture: catalog.json

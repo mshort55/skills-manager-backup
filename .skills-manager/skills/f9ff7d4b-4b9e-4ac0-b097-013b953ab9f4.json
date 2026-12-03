@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9ff7d4b-4b9e-4ac0-b097-013b953ab9f4",
+  "path": "writing-fragments",
+  "path_key": "writing-fragments",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/writing-fragments",
+    "subpath": "skills/in-progress/writing-fragments",
+    "branch": null
+  }
+}

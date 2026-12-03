@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "185c3e44-df23-4ac5-9b91-21a9c0bbd0d9",
+  "path": "design-html-slide",
+  "path_key": "design-html-slide",
+  "enabled": true,
+  "tags": [
+    "Local"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

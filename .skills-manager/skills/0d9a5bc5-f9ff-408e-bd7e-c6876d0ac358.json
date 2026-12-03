@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "0d9a5bc5-f9ff-408e-bd7e-c6876d0ac358",
+  "path": "tdd-2",
+  "path_key": "tdd-2",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/tdd",
+    "subpath": "skills/tdd",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "33d5f662-c218-4cad-816b-5a993073b450",
+  "path": "documenting-legacy-codebases",
+  "path_key": "documenting-legacy-codebases",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/documenting-legacy-codebases",
+    "subpath": "plugins/technical-writer/skills/documenting-legacy-codebases",
+    "branch": null
+  }
+}

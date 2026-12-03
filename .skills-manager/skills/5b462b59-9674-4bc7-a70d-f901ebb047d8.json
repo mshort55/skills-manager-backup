@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b462b59-9674-4bc7-a70d-f901ebb047d8",
+  "path": "grilling",
+  "path_key": "grilling",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/grilling",
+    "subpath": "skills/productivity/grilling",
+    "branch": null
+  }
+}

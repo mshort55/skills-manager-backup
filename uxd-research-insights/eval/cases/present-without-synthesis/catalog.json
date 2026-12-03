@@ -1,0 +1,26 @@
+{
+  "eligible_rows": [
+    {
+      "product_area": "Red Hat AI (RH AI)",
+      "study_title": "AI Engineer Persona Interviews",
+      "owners": "Yahav Manor, Yingzhao Zhou",
+      "method": "interviews",
+      "external_n": 12,
+      "month_completed": "January",
+      "year": 2025,
+      "report_file_id": "FIXTURE_AIENG_2025",
+      "fixture_path": "reports/ai-engineer-persona-interviews.md"
+    },
+    {
+      "product_area": "Red Hat AI (RH AI)",
+      "study_title": "RHOAI Power User Survey",
+      "owners": "Marc Jackson",
+      "method": "survey",
+      "external_n": 48,
+      "month_completed": "August",
+      "year": 2023,
+      "report_file_id": "FIXTURE_RHOAI_2023",
+      "fixture_path": "reports/rhoai-power-user-survey.md"
+    }
+  ]
+}

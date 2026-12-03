@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "489e5386-d170-47b5-acda-0b86d1c3192b",
+  "path": "design-html-diagram",
+  "path_key": "design-html-diagram",
+  "enabled": true,
+  "tags": [
+    "Local"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

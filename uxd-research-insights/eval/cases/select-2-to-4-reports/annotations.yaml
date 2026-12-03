@@ -1,0 +1,13 @@
+case_type: select-2-to-4-reports
+must_include_titles:
+  - AI Engineer Persona Interviews
+must_exclude_titles:
+  - Ansible Operator Onboarding
+  - Early RHOAI Exploratory Diary Study
+candidate_titles:
+  - AI Engineer Persona Interviews
+  - InstructLab Eval Workflow Study
+  - RHOAI Power User Survey
+  - Model Serving Docs Usability
+  - Early RHOAI Exploratory Diary Study
+  - Ansible Operator Onboarding

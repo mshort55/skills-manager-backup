@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "fc7b481d-e154-4bc7-a3ac-420c3f3ebd8d",
+  "path": "principle-experience-first",
+  "path_key": "principle-experience-first",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-experience-first",
+    "subpath": "skills/principle-experience-first",
+    "branch": null
+  }
+}

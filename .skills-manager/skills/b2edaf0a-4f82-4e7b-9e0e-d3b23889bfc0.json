@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b2edaf0a-4f82-4e7b-9e0e-d3b23889bfc0",
+  "path": "writing-unit-tests",
+  "path_key": "writing-unit-tests",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/writing-unit-tests",
+    "subpath": "plugins/principal-engineer/skills/writing-unit-tests",
+    "branch": null
+  }
+}

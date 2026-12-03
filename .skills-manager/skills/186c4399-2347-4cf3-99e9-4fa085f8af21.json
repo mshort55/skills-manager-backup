@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "186c4399-2347-4cf3-99e9-4fa085f8af21",
+  "path": "principle-migrate-callers-then-delete-legacy-apis",
+  "path_key": "principle-migrate-callers-then-delete-legacy-apis",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-migrate-callers-then-delete-legacy-apis",
+    "subpath": "skills/principle-migrate-callers-then-delete-legacy-apis",
+    "branch": null
+  }
+}

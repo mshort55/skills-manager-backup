@@ -1,0 +1,6 @@
+prompt: >-
+  Using the uxd-research-insights skill and fixture catalog.json in this case
+  directory (treat as the full eligible spreadsheet catalog; do not call
+  network or MCP tools): "Do we have UX research on quantum teleportation UX
+  for satellite operators?"
+fixture: catalog.json

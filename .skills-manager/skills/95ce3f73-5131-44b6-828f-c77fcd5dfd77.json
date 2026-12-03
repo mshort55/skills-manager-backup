@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "95ce3f73-5131-44b6-828f-c77fcd5dfd77",
+  "path": "wizard",
+  "path_key": "wizard",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/wizard",
+    "subpath": "skills/engineering/wizard",
+    "branch": null
+  }
+}

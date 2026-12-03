@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3bb7e52-afc8-4799-bde7-8f87ac7910df",
+  "path": "multi-agent-review",
+  "path_key": "multi-agent-review",
+  "enabled": true,
+  "tags": [
+    "Riekelt multi-agent-review"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/multi-agent-review/multi-agent-review",
+    "subpath": "plugins/multi-agent-review/skills/multi-agent-review",
+    "branch": null
+  }
+}

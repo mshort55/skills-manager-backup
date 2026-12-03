@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "eaa38e12-1c75-4dca-a640-9b936a82f4a9",
+  "path": "principle-laziness-protocol",
+  "path_key": "principle-laziness-protocol",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-laziness-protocol",
+    "subpath": "skills/principle-laziness-protocol",
+    "branch": null
+  }
+}

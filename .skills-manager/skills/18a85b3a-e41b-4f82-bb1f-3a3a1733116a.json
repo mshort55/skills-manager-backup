@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "18a85b3a-e41b-4f82-bb1f-3a3a1733116a",
+  "path": "principle-build-the-lever",
+  "path_key": "principle-build-the-lever",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-build-the-lever",
+    "subpath": "skills/principle-build-the-lever",
+    "branch": null
+  }
+}

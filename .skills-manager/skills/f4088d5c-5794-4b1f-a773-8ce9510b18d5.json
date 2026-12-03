@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4088d5c-5794-4b1f-a773-8ce9510b18d5",
+  "path": "typescript-best-practices",
+  "path_key": "typescript-best-practices",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/typescript-best-practices",
+    "subpath": "skills/typescript-best-practices",
+    "branch": null
+  }
+}

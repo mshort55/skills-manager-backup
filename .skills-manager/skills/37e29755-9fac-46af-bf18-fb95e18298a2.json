@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37e29755-9fac-46af-bf18-fb95e18298a2",
+  "path": "critique-forms",
+  "path_key": "critique-forms",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "3497aba9-6bf0-46d1-b039-7b03cd9b70dd",
+  "path": "teach-2",
+  "path_key": "teach-2",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/teach",
+    "subpath": "skills/teach",
+    "branch": null
+  }
+}

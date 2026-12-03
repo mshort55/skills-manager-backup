@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f64527c-4d2e-4bb8-a760-09b020e4fd7a",
+  "path": "writing-beats",
+  "path_key": "writing-beats",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/writing-beats",
+    "subpath": "skills/in-progress/writing-beats",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "10f82891-0e9b-46f1-bd68-1cd6425c1769",
+  "path": "principle-outcome-oriented-execution",
+  "path_key": "principle-outcome-oriented-execution",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-outcome-oriented-execution",
+    "subpath": "skills/principle-outcome-oriented-execution",
+    "branch": null
+  }
+}

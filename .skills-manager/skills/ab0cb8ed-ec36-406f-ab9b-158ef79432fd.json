@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab0cb8ed-ec36-406f-ab9b-158ef79432fd",
+  "path": "principle-test-behavior-not-implementation",
+  "path_key": "principle-test-behavior-not-implementation",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-test-behavior-not-implementation",
+    "subpath": "skills/principle-test-behavior-not-implementation",
+    "branch": null
+  }
+}

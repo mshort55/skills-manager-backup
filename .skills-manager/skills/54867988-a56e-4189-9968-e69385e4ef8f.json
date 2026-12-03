@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "54867988-a56e-4189-9968-e69385e4ef8f",
+  "path": "tdd",
+  "path_key": "tdd",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/tdd",
+    "subpath": "skills/engineering/tdd",
+    "branch": null
+  }
+}

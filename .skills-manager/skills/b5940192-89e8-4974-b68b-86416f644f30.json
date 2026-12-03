@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5940192-89e8-4974-b68b-86416f644f30",
+  "path": "teach",
+  "path_key": "teach",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/teach",
+    "subpath": "skills/productivity/teach",
+    "branch": null
+  }
+}

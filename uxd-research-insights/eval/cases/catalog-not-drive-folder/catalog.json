@@ -1,0 +1,35 @@
+{
+  "sheet": "Completed (Formal) Research",
+  "eligible_rows": [
+    {
+      "product_area": "Hybrid Platforms",
+      "study_title": "OpenShift Onboarding Friction Interviews",
+      "owners": "Marc Jackson",
+      "goal": "Understand first-week onboarding friction for new cluster admins",
+      "report_url": "https://docs.google.com/presentation/d/FIXTURE_ONBOARD_2025/edit",
+      "method": "interviews",
+      "month_completed": "March",
+      "year": 2025
+    },
+    {
+      "product_area": "Red Hat AI (RH AI)",
+      "study_title": "AI Engineer Persona Interviews",
+      "owners": "Yahav Manor, Yingzhao Zhou",
+      "goal": "Define AI engineer persona workflows",
+      "report_url": "https://docs.google.com/presentation/d/FIXTURE_AIENG_2025/edit",
+      "method": "interviews",
+      "month_completed": "January",
+      "year": 2025
+    }
+  ],
+  "ineligible_rows": [
+    {
+      "study_title": "Draft Competitive Scan (no completion month)",
+      "report_url": "https://docs.google.com/presentation/d/FIXTURE_DRAFT/edit",
+      "month_completed": "",
+      "year": 2025,
+      "reason_skipped": "Column O empty"
+    }
+  ],
+  "notes": "Drive Context Folder is NOT a valid catalog for this skill."
+}

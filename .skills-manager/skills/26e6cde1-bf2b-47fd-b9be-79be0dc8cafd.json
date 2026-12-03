@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "26e6cde1-bf2b-47fd-b9be-79be0dc8cafd",
+  "path": "how",
+  "path_key": "how",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/how",
+    "subpath": "skills/how",
+    "branch": null
+  }
+}

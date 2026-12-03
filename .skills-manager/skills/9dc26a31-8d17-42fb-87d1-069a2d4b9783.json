@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "9dc26a31-8d17-42fb-87d1-069a2d4b9783",
+  "path": "chief-of-staff",
+  "path_key": "chief-of-staff",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/chief-of-staff",
+    "subpath": "skills/in-progress/chief-of-staff",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "daffbaca-5beb-4f90-826d-d2603f8d5bbc",
+  "path": "principle-boundary-discipline",
+  "path_key": "principle-boundary-discipline",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-boundary-discipline",
+    "subpath": "skills/principle-boundary-discipline",
+    "branch": null
+  }
+}

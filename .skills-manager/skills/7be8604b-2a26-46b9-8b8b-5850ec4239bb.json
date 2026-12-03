@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7be8604b-2a26-46b9-8b8b-5850ec4239bb",
+  "path": "maintain-formal-verification-skill",
+  "path_key": "maintain-formal-verification-skill",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/maintain-formal-verification-skill",
+    "subpath": "skills/maintain-formal-verification-skill",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a7f0e9f-dac7-4c9e-b368-84a4fde3e19d",
+  "path": "principle-separate-before-serializing-shared-state",
+  "path_key": "principle-separate-before-serializing-shared-state",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-separate-before-serializing-shared-state",
+    "subpath": "skills/principle-separate-before-serializing-shared-state",
+    "branch": null
+  }
+}

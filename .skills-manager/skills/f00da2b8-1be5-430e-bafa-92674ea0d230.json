@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f00da2b8-1be5-430e-bafa-92674ea0d230",
+  "path": "principle-subtract-before-you-add",
+  "path_key": "principle-subtract-before-you-add",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-subtract-before-you-add",
+    "subpath": "skills/principle-subtract-before-you-add",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "730e5cb0-0aa2-4ea2-8191-14fcba7f5858",
+  "path": "principle-explain-the-number",
+  "path_key": "principle-explain-the-number",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-explain-the-number",
+    "subpath": "skills/principle-explain-the-number",
+    "branch": null
+  }
+}

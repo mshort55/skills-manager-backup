@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6393075-4db4-40d0-ae2a-d644e4848c30",
+  "path": "poteto-help",
+  "path_key": "poteto-help",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/poteto-help",
+    "subpath": "skills/poteto-help",
+    "branch": null
+  }
+}

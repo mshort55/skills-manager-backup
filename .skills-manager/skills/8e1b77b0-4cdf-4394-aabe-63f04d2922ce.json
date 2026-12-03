@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e1b77b0-4cdf-4394-aabe-63f04d2922ce",
+  "path": "wayfinder",
+  "path_key": "wayfinder",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/wayfinder",
+    "subpath": "skills/engineering/wayfinder",
+    "branch": null
+  }
+}

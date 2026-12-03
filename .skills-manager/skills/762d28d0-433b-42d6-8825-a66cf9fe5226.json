@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "762d28d0-433b-42d6-8825-a66cf9fe5226",
+  "path": "pr",
+  "path_key": "pr",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/pr",
+    "subpath": "skills/engineering/pr",
+    "branch": null
+  }
+}

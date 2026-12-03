@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "79860b16-ff18-4b3f-bd36-a148eee0bcbf",
+  "path": "to-tickets",
+  "path_key": "to-tickets",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-tickets",
+    "subpath": "skills/engineering/to-tickets",
+    "branch": null
+  }
+}

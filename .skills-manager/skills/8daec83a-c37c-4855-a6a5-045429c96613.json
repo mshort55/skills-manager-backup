@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8daec83a-c37c-4855-a6a5-045429c96613",
+  "path": "principle-sequence-verifiable-units",
+  "path_key": "principle-sequence-verifiable-units",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-sequence-verifiable-units",
+    "subpath": "skills/principle-sequence-verifiable-units",
+    "branch": null
+  }
+}

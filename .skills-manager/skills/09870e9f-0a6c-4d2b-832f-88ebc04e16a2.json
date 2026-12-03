@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "09870e9f-0a6c-4d2b-832f-88ebc04e16a2",
+  "path": "setup-ts-deep-modules",
+  "path_key": "setup-ts-deep-modules",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/setup-ts-deep-modules",
+    "subpath": "skills/in-progress/setup-ts-deep-modules",
+    "branch": null
+  }
+}

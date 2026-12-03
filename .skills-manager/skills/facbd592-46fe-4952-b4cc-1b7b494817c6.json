@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "facbd592-46fe-4952-b4cc-1b7b494817c6",
+  "path": "loop-me",
+  "path_key": "loop-me",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/loop-me",
+    "subpath": "skills/in-progress/loop-me",
+    "branch": null
+  }
+}

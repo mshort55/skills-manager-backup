@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd31c6df-8433-4da1-b872-d30961230a51",
+  "path": "keeping-one-source-of-truth",
+  "path_key": "keeping-one-source-of-truth",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/keeping-one-source-of-truth",
+    "subpath": "plugins/principal-engineer/skills/keeping-one-source-of-truth",
+    "branch": null
+  }
+}

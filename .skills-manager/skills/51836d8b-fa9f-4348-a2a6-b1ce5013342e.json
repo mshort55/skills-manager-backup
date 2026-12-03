@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "51836d8b-fa9f-4348-a2a6-b1ce5013342e",
+  "path": "testing-changes",
+  "path_key": "testing-changes",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/testing-changes",
+    "subpath": "plugins/principal-engineer/skills/testing-changes",
+    "branch": null
+  }
+}

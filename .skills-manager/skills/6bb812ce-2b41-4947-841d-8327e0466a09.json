@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bb812ce-2b41-4947-841d-8327e0466a09",
+  "path": "setup-pstack",
+  "path_key": "setup-pstack",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/setup-pstack",
+    "subpath": "skills/setup-pstack",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "08c1ebce-0a1e-4257-bb31-875435d41611",
+  "path": "correct",
+  "path_key": "correct",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/correct",
+    "subpath": "skills/correct",
+    "branch": null
+  }
+}

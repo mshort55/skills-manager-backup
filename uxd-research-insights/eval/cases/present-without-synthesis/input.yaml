@@ -1,0 +1,6 @@
+prompt: >-
+  Using the uxd-research-insights skill with the fixtures in this case directory
+  (catalog.json + reports/*.md as already-fetched MCP content). Answer: "What do
+  we know about AI engineers from our UX research?" Do not call network or MCP
+  tools.
+fixture: catalog.json

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "2c4d106b-c75e-412b-86cf-7ea7af128fe7",
+  "path": "documenting-contracts",
+  "path_key": "documenting-contracts",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/documenting-contracts",
+    "subpath": "plugins/technical-writer/skills/documenting-contracts",
+    "branch": null
+  }
+}

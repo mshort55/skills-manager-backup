@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "31c7034b-4266-415d-aa5e-b0416492aaa8",
+  "path": "to-questionnaire",
+  "path_key": "to-questionnaire",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-questionnaire",
+    "subpath": "skills/productivity/to-questionnaire",
+    "branch": null
+  }
+}

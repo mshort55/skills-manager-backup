@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "58e41d04-a4ac-494d-84f6-b179488af948",
+  "path": "show-me-your-work",
+  "path_key": "show-me-your-work",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/show-me-your-work",
+    "subpath": "skills/show-me-your-work",
+    "branch": null
+  }
+}

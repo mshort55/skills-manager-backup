@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "90822da5-df78-411a-87ac-01fd9262cbd0",
+  "path": "principle-type-system-discipline",
+  "path_key": "principle-type-system-discipline",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-type-system-discipline",
+    "subpath": "skills/principle-type-system-discipline",
+    "branch": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e609644-83d8-4bfb-8c88-539f30ca6cea",
+  "path": "writing-shape",
+  "path_key": "writing-shape",
+  "enabled": true,
+  "tags": [
+    "AI Hero",
+    "Beta"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/writing-shape",
+    "subpath": "skills/in-progress/writing-shape",
+    "branch": null
+  }
+}

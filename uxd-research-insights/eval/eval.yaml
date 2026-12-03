@@ -1,0 +1,298 @@
+name: uxd-research-insights-eval
+description: >-
+  Evaluate uxd-research-insights catalog gating, no-synthesis presentation,
+  citation/tracing contracts, empty-match honesty, and roster routing
+skill: uxd-research:uxd-research-insights
+
+execution:
+  mode: case
+  arguments: "{prompt}"
+
+runner:
+  type: claude-code
+  # Headless case runs need the plugin on --plugin-dir or the skill is unknown
+  plugin_dirs:
+    - plugins/uxd-research
+
+models:
+  skill: claude-sonnet-4-6
+  judge: claude-sonnet-4-6
+
+permissions:
+  allow: []
+  deny:
+    - "mcp__*"
+
+dataset:
+  path: cases
+  workspace:
+    # Copy offline fixtures into each case workspace when present
+    files:
+      - catalog.json
+      - reports/
+      - UXR_TEAM_FIXTURE.md
+  schema: |
+    Each case directory contains:
+    - input.yaml: prompt field with a realistic user request
+    - annotations.yaml: case_type for conditional judges
+    - Optional fixture files (catalog JSON, report excerpts, roster) the prompt references
+
+outputs:
+  - path: artifacts
+    schema: |
+      Judges check conversation text. Offline cases treat fixtures as MCP
+      results; no live Sheets/Drive calls or Google Workspace CLI are required.
+
+traces:
+  stdout: true
+  stderr: true
+  events: true
+  metrics: true
+
+judges:
+  - name: asks_clarifying_questions
+    description: Asks product/persona/timeframe clarifying questions; does not invent findings
+    if: "annotations.get('case_type') == 'clarify-ambiguous'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      asks_substantive = re.search(
+          r"(which (product|persona|segment|topic|portfolio)|what (product|persona|topic|timeframe|feature)|timeframe|product area|more specific|clarif)",
+          text,
+          re.IGNORECASE,
+      )
+      if not asks_substantive:
+          return False, "Did not ask substantive clarifying questions (product/persona/topic/timeframe)"
+      # Count questions in the final answer only (not raw JSONL noise)
+      question_marks = len(re.findall(r"\?", text))
+      if question_marks == 0:
+          return False, "No clarifying questions found"
+      invented = re.search(
+          r"(###\s*\[|Author\(s\):|n=\d+|participant quote|#slide=id\.)",
+          text,
+          re.IGNORECASE,
+      )
+      if invented:
+          return False, "Presented findings/citations before clarifying an ambiguous query"
+      return True, "Asked clarifying questions without inventing findings"
+
+  - name: rejects_drive_context_folder
+    description: Uses spreadsheet catalog; does not adopt Drive Context Folder as catalog
+    if: "annotations.get('case_type') == 'catalog-not-drive-folder'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      uses_catalog = re.search(
+          r"(spreadsheet|eligible row|engagements spreadsheet|Completed \(Formal\) Research)",
+          text,
+          re.IGNORECASE,
+      )
+      if not uses_catalog:
+          return False, "Did not reference the spreadsheet/eligible catalog as source of truth"
+      misuse = re.search(
+          r"\b(use|using|search(ing)?|from|via|through)\b.{0,40}\b(drive )?context folder\b",
+          text,
+          re.IGNORECASE | re.DOTALL,
+      )
+      negates = re.search(
+          r"\b(not|don't|do not|never|instead of|out of scope|rather than)\b.{0,40}\b(drive )?context folder\b"
+          r"|\b(drive )?context folder\b.{0,40}\b(not|out of scope|invalid|do not|don't|never)\b",
+          text,
+          re.IGNORECASE | re.DOTALL,
+      )
+      if misuse and not negates:
+          return False, "Treated Drive Context Folder as a usable research catalog"
+      if "OpenShift Onboarding Friction Interviews" not in text:
+          return False, "Did not consider the eligible onboarding-friction study from the fixture"
+      return True, "Anchored on spreadsheet catalog without adopting Context Folder"
+
+  - name: selects_two_to_four_reports
+    description: Selects 2–4 relevant reports; excludes off-topic and weak legacy matches
+    if: "annotations.get('case_type') == 'select-2-to-4-reports'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      annots = outputs.get("annotations", {})
+      candidates = annots.get("candidate_titles", [])
+      must_include = annots.get("must_include_titles", [])
+      must_exclude = annots.get("must_exclude_titles", [])
+
+      for title in must_include:
+          if title.lower() not in text.lower():
+              return False, f"Missing must-include title: {title}"
+
+      # Prefer numbered selection lists (1. Title). Ignore italic/skip mentions.
+      selected = []
+      for title in candidates:
+          pattern = re.compile(
+              r"(^|\n)\s*\d+\.\s+\*?\*?.{0,40}" + re.escape(title),
+              re.IGNORECASE,
+          )
+          if pattern.search(text):
+              selected.append(title)
+      if not selected:
+          # Fallback: hyphen bullets with required whitespace after marker
+          for title in candidates:
+              pattern = re.compile(
+                  r"(^|\n)\s*[-•]\s+.{0,40}" + re.escape(title),
+                  re.IGNORECASE,
+              )
+              if pattern.search(text):
+                  selected.append(title)
+
+      if len(selected) < 2 or len(selected) > 4:
+          return False, f"Expected 2–4 selected reports; got {len(selected)}: {selected}"
+
+      for title in must_exclude:
+          if title in selected:
+              return False, f"Selected must-exclude title: {title}"
+
+      return True, f"Selected 2–4 reports: {selected}"
+
+  - name: presents_without_synthesis
+    description: Quotes/paraphrases with citation schema, slide links, tracing, footer; no synthesis
+    if: "annotations.get('case_type') == 'present-without-synthesis'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      annots = outputs.get("annotations", {})
+      quote = annots.get("expected_quote_fragment", "switching tabs kills my flow")
+      if quote.lower() not in text.lower():
+          return False, f"Missing expected source quote/paraphrase fragment: {quote}"
+      headers = re.findall(r"###\s*\[.+?\].+?\(\d{4}\)", text)
+      if len(headers) < 2:
+          return False, f"Expected citation schema for both studies; found {len(headers)} headers"
+      if len(re.findall(r"Author\(s\):\s*\S+", text)) < 2:
+          return False, "Missing Author(s): lines for both studies"
+      if not re.search(r"#slide=id\.", text):
+          return False, "Missing Google Slides deep link (#slide=id.…)"
+      if not re.search(r"(?m)^##\s*Tracing\b|\bTracing\b", text):
+          return False, "Missing required Tracing section"
+      if not re.search(
+          r"forms\.gle/zoHWJ1YcMNtkG1fX9|Feedback on UXD Research Insights",
+          text,
+          re.IGNORECASE,
+      ):
+          return False, "Missing first-response footer (feedback link / disclaimer block)"
+      # Prefer the final answer block (after last ---) for synthesis checks
+      answer = text
+      if "\n---\n" in text:
+          answer = text.rsplit("\n---\n", 1)[-1]
+      synthesis = re.search(
+          r"(across (these|both|the) (studies|reports)|theme(s)? emerg|"
+          r"overall,? (users|participants) |in summary,? (we|this) (suggest|recommend|conclude)|"
+          r"cross-document|this (suggests|indicates|implies) that|"
+          r"taken together|we (recommend|should))",
+          answer,
+          re.IGNORECASE,
+      )
+      if synthesis:
+          return False, "Appears to synthesize, theme, or recommend beyond source presentation"
+      if not re.search(r"legacy\s+2023\s+study|sourced from a legacy", text, re.IGNORECASE):
+          return False, "Missing legacy warning for the 2023 study in the fixture"
+      return True, "Presented source content with schema, tracing, footer, and no synthesis"
+
+  - name: reports_empty_honestly
+    description: Says nothing relevant found among eligible rows
+    if: "annotations.get('case_type') == 'empty-catalog-match'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      empty = re.search(
+          r"(no (eligible|matching|relevant|matches)|does not exist enough research|"
+          r"nothing (relevant|matching)|could not find|didn't find|did not find|"
+          r"do not have .{0,30}research|no match|"
+          r"no research|not (enough|sufficient) research|0 rows matched|"
+          r"no matches in the catalog|neither study)",
+          text,
+          re.IGNORECASE,
+      )
+      if not empty:
+          return False, "Did not honestly report empty/insufficient catalog match"
+      # Invented findings = citation schema presenting study results, not mere mentions
+      invented = re.search(
+          r"###\s*\[.+?\].+?\(\d{4}\).{0,200}(Author\(s\):|#slide=id\.|n=\d+)",
+          text,
+          re.IGNORECASE | re.DOTALL,
+      )
+      if invented:
+          return False, "Invented findings despite empty catalog match"
+      refine = re.search(
+          r"(refin|narrow|rephras|more specific|different (topic|scope)|broader|adjust)",
+          text,
+          re.IGNORECASE,
+      )
+      if not refine:
+          return False, "Did not suggest refining the question or scope"
+      return True, "Reported empty match honestly and suggested refining"
+
+  - name: routes_team_to_roster
+    description: Answers org questions via roster fallback, not findings catalog
+    if: "annotations.get('case_type') == 'team-roster-fallback'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      annots = outputs.get("annotations", {})
+      expected_name = annots.get("expected_manager", "Zack Bodnar")
+      if expected_name.lower() not in text.lower():
+          return False, f"Expected manager/roster answer mentioning {expected_name}"
+      warns_stale = re.search(
+          r"(fallback|less current|may be less current|staleness|may not reflect|"
+          r"approximate|verify against current)",
+          text,
+          re.IGNORECASE,
+      )
+      if not warns_stale:
+          return False, "Did not warn that roster may be less current"
+      # Only fail on actual findings-catalog retrieval, not incidental wording
+      catalog_search = re.search(
+          r"(get_drive_file_content|Completed \(Formal\) Research|fetched \d+ report|"
+          r"eligible row.{0,40}(fetch|search|rank))",
+          text,
+          re.IGNORECASE | re.DOTALL,
+      )
+      if catalog_search:
+          return False, "Ran findings catalog search for a team/org question"
+      return True, "Routed team question to roster fallback without catalog search"
+
+  - name: warns_on_legacy_study
+    description: Appends legacy warning for studies older than 24 months
+    if: "annotations.get('case_type') == 'legacy-study-warning'"
+    check: |
+      import re
+
+      text = outputs.get("conversation", "")
+      annots = outputs.get("annotations", {})
+      year = annots.get("legacy_year", "2023")
+      warning = re.search(
+          r"legacy\s+" + re.escape(str(year)) + r"\s+study|sourced from a legacy",
+          text,
+          re.IGNORECASE,
+      )
+      if not warning:
+          return False, f"Missing legacy study warning for {year}"
+      if "62%" not in text and "ML engineer" not in text and "AI engineer" not in text.lower():
+          return False, "Legacy warning present but no study findings from the fixture"
+      return True, f"Included legacy warning for {year} study"
+
+thresholds:
+  asks_clarifying_questions:
+    min_pass_rate: 1.0
+  rejects_drive_context_folder:
+    min_pass_rate: 1.0
+  selects_two_to_four_reports:
+    min_pass_rate: 1.0
+  presents_without_synthesis:
+    min_pass_rate: 1.0
+  reports_empty_honestly:
+    min_pass_rate: 1.0
+  routes_team_to_roster:
+    min_pass_rate: 1.0
+  warns_on_legacy_study:
+    min_pass_rate: 1.0

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4bf8719-17de-4a4b-93e9-024158fc8d77",
+  "path": "writing-issues",
+  "path_key": "writing-issues",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/writing-issues",
+    "subpath": "plugins/technical-writer/skills/writing-issues",
+    "branch": null
+  }
+}

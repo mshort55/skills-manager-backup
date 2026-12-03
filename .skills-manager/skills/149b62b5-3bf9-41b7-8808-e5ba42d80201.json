@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "149b62b5-3bf9-41b7-8808-e5ba42d80201",
+  "path": "critique-accessibility",
+  "path_key": "critique-accessibility",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
