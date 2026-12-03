@@ -4,7 +4,9 @@
   "path": "critique-forms",
   "path_key": "critique-forms",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Critique"
+  ],
   "source": {
     "type": "local",
     "ref": null,

@@ -4,7 +4,9 @@
   "path": "critique-argument",
   "path_key": "critique-argument",
   "enabled": true,
-  "tags": [],
+  "tags": [
+    "Critique"
+  ],
   "source": {
     "type": "local",
     "ref": null,
