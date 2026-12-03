@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "3353312e-3589-4958-a59a-9f2a49df960f",
+  "path": "competitors",
+  "path_key": "competitors",
+  "enabled": true,
+  "tags": [
+    "Marketing"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "coreyhaines31/marketingskills/competitors",
+    "subpath": "skills/competitors",
+    "branch": null
+  }
+}

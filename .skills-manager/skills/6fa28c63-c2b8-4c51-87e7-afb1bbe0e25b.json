@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6fa28c63-c2b8-4c51-87e7-afb1bbe0e25b",
+  "path": "customer-research",
+  "path_key": "customer-research",
+  "enabled": true,
+  "tags": [
+    "Marketing"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "coreyhaines31/marketingskills/customer-research",
+    "subpath": "skills/customer-research",
+    "branch": null
+  }
+}

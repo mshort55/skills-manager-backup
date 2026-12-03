@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0ac7d7f-b514-430e-981b-2dab1a972a10",
+  "path": "prospecting",
+  "path_key": "prospecting",
+  "enabled": true,
+  "tags": [
+    "Marketing"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "coreyhaines31/marketingskills/prospecting",
+    "subpath": "skills/prospecting",
+    "branch": null
+  }
+}
