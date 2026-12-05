@@ -5,6 +5,7 @@
   "path_key": "reviewing-technical-prose",
   "enabled": true,
   "tags": [
+    "Default",
     "Riekelt technical-writer"
   ],
   "source": {

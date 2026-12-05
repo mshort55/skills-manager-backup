@@ -5,6 +5,7 @@
   "path_key": "principle-type-system-discipline",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

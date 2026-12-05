@@ -5,6 +5,7 @@
   "path_key": "writing-runbooks",
   "enabled": true,
   "tags": [
+    "Default",
     "Riekelt technical-writer"
   ],
   "source": {

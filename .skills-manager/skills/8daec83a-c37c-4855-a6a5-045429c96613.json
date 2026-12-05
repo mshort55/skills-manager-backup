@@ -5,6 +5,7 @@
   "path_key": "principle-sequence-verifiable-units",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

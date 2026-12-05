@@ -5,6 +5,7 @@
   "path_key": "principle-build-the-lever",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

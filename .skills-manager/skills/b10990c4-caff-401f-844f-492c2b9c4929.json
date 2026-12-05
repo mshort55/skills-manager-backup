@@ -5,6 +5,7 @@
   "path_key": "ketchup",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

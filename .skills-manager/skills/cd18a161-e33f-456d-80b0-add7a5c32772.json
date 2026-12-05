@@ -5,6 +5,7 @@
   "path_key": "writing-design-docs",
   "enabled": true,
   "tags": [
+    "Default",
     "Riekelt technical-writer"
   ],
   "source": {

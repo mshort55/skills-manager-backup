@@ -5,6 +5,7 @@
   "path_key": "interrogate",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

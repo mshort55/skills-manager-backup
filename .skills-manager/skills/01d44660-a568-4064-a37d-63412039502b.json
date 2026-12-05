@@ -5,6 +5,7 @@
   "path_key": "recall",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

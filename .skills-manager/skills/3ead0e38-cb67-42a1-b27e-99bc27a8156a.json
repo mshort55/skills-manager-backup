@@ -5,6 +5,7 @@
   "path_key": "blast-radius",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

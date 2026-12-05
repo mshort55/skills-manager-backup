@@ -5,6 +5,7 @@
   "path_key": "create-verification-skill",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

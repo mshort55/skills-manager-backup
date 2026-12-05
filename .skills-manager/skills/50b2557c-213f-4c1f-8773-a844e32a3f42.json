@@ -5,6 +5,7 @@
   "path_key": "principle-guard-the-context-window",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

@@ -6,7 +6,8 @@
   "enabled": true,
   "tags": [
     "AI Hero",
-    "Beta"
+    "Beta",
+    "Default"
   ],
   "source": {
     "type": "skillssh",

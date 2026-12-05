@@ -5,6 +5,7 @@
   "path_key": "statechart",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

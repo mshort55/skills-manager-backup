@@ -5,6 +5,7 @@
   "path_key": "automate-me",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

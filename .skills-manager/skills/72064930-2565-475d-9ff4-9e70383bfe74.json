@@ -5,6 +5,7 @@
   "path_key": "principle-attack-the-premise",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

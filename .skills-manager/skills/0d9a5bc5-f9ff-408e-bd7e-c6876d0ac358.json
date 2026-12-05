@@ -5,6 +5,7 @@
   "path_key": "tdd-2",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

@@ -5,6 +5,7 @@
   "path_key": "principle-migrate-callers-then-delete-legacy-apis",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

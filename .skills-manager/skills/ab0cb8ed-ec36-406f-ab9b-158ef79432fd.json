@@ -5,6 +5,7 @@
   "path_key": "principle-test-behavior-not-implementation",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

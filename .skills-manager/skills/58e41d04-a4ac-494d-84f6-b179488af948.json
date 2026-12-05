@@ -5,6 +5,7 @@
   "path_key": "show-me-your-work",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

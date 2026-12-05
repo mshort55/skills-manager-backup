@@ -5,6 +5,7 @@
   "path_key": "make-bot-ui",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

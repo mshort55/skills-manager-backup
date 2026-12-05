@@ -5,7 +5,8 @@
   "path_key": "writing-for-agents",
   "enabled": true,
   "tags": [
-    "AI Hero"
+    "AI Hero",
+    "Default"
   ],
   "source": {
     "type": "skillssh",

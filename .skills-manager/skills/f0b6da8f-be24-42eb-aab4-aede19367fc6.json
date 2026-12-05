@@ -5,6 +5,7 @@
   "path_key": "benchmark-checklist",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

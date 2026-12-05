@@ -5,6 +5,7 @@
   "path_key": "poteto-help",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

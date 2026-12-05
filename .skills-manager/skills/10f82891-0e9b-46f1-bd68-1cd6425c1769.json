@@ -5,6 +5,7 @@
   "path_key": "principle-outcome-oriented-execution",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

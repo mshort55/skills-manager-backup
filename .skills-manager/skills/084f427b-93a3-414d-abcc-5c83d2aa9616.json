@@ -5,6 +5,7 @@
   "path_key": "competitor-profiling",
   "enabled": true,
   "tags": [
+    "Default",
     "Marketing"
   ],
   "source": {

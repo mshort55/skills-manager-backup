@@ -5,6 +5,7 @@
   "path_key": "customer-research",
   "enabled": true,
   "tags": [
+    "Default",
     "Marketing"
   ],
   "source": {

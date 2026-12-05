@@ -5,6 +5,7 @@
   "path_key": "principle-laziness-protocol",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

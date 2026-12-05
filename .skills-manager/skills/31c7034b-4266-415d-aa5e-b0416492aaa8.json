@@ -5,7 +5,8 @@
   "path_key": "to-questionnaire",
   "enabled": true,
   "tags": [
-    "AI Hero"
+    "AI Hero",
+    "Default"
   ],
   "source": {
     "type": "skillssh",

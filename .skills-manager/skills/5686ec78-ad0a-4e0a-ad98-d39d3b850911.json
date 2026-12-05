@@ -5,7 +5,8 @@
   "path_key": "critique-docs",
   "enabled": true,
   "tags": [
-    "Critique"
+    "Critique",
+    "Default"
   ],
   "source": {
     "type": "local",

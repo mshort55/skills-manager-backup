@@ -5,6 +5,7 @@
   "path_key": "principle-fix-root-causes",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

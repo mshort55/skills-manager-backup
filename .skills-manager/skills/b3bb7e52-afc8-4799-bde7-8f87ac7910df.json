@@ -5,6 +5,7 @@
   "path_key": "multi-agent-review",
   "enabled": true,
   "tags": [
+    "Default",
     "Riekelt multi-agent-review"
   ],
   "source": {

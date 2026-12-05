@@ -5,6 +5,7 @@
   "path_key": "principle-model-the-domain",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

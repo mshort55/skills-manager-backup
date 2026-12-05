@@ -5,6 +5,7 @@
   "path_key": "sharpen",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {

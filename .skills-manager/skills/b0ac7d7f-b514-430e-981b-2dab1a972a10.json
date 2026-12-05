@@ -5,6 +5,7 @@
   "path_key": "prospecting",
   "enabled": true,
   "tags": [
+    "Default",
     "Marketing"
   ],
   "source": {

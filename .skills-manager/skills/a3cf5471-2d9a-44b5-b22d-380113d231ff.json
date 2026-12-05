@@ -5,6 +5,7 @@
   "path_key": "principle-make-operations-idempotent",
   "enabled": true,
   "tags": [
+    "Default",
     "PStack"
   ],
   "source": {
