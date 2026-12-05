@@ -3,5 +3,7 @@
   "scenario_id": "716a3deb-0eca-47eb-a004-0987bd2bad26",
   "skill_id": "cd18a161-e33f-456d-80b0-add7a5c32772",
   "sort_order": 18,
-  "tools": {}
+  "tools": {
+    "codex": true
+  }
 }
