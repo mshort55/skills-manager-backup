@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1552bed-1bc7-4dde-bc04-d80a637ec13b",
+  "path": "critique-usability",
+  "path_key": "critique-usability",
+  "enabled": true,
+  "tags": [
+    "Critique"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

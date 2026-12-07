@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "73aeedb1-27dd-48bd-a1fd-2c067e71eb0e",
+  "path": "to-spec",
+  "path_key": "to-spec",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/to-spec",
+    "subpath": "skills/engineering/to-spec",
+    "branch": null
+  }
+}

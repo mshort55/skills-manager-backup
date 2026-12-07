@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c26868c-73c7-49ed-8009-3b1803a6fbf4",
+  "path": "sales-enablement",
+  "path_key": "sales-enablement",
+  "enabled": true,
+  "tags": [
+    "Marketing"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "coreyhaines31/marketingskills/sales-enablement",
+    "subpath": "skills/sales-enablement",
+    "branch": null
+  }
+}

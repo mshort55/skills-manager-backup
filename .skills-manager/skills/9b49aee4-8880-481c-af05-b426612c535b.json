@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b49aee4-8880-481c-af05-b426612c535b",
+  "path": "operating-safely",
+  "path_key": "operating-safely",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/operating-safely",
+    "subpath": "plugins/principal-engineer/skills/operating-safely",
+    "branch": null
+  }
+}

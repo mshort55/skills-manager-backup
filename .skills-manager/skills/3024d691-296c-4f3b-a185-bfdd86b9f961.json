@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "3024d691-296c-4f3b-a185-bfdd86b9f961",
+  "path": "research",
+  "path_key": "research",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/research",
+    "subpath": "skills/engineering/research",
+    "branch": null
+  }
+}

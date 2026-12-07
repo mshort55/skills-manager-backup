@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c1fec35d-2bac-438d-bfe8-5d40c88d36f1",
+  "path": "principle-fix-root-causes",
+  "path_key": "principle-fix-root-causes",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-fix-root-causes",
+    "subpath": "skills/principle-fix-root-causes",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8963741e-8ed9-49bd-90e5-9dc387ef3b7c",
+  "path": "ketchup-video",
+  "path_key": "ketchup-video",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/ketchup-video",
+    "subpath": "skills/ketchup-video",
+    "branch": null
+  }
+}

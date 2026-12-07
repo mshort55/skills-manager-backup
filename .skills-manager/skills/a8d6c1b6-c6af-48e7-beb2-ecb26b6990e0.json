@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8d6c1b6-c6af-48e7-beb2-ecb26b6990e0",
+  "path": "ask-matt",
+  "path_key": "ask-matt",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/ask-matt",
+    "subpath": "skills/engineering/ask-matt",
+    "branch": null
+  }
+}

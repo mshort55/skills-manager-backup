@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1e45ea7-b8d0-42b7-99c7-d43fb5835c99",
+  "path": "critique-microcopy",
+  "path_key": "critique-microcopy",
+  "enabled": true,
+  "tags": [
+    "Critique"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

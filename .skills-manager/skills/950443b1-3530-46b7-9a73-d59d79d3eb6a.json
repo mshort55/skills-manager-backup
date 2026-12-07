@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "950443b1-3530-46b7-9a73-d59d79d3eb6a",
+  "path": "create-formal-verification-skill",
+  "path_key": "create-formal-verification-skill",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/create-formal-verification-skill",
+    "subpath": "skills/create-formal-verification-skill",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "891c7091-3341-48f1-9537-ed6cf6ca7ccd",
+  "path": "bro",
+  "path_key": "bro",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/bro",
+    "subpath": "skills/bro",
+    "branch": null
+  }
+}

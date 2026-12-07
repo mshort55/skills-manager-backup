@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "003a2cb4-96e5-4f08-862b-b956a8e5b504",
+  "path": "arena",
+  "path_key": "arena",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/arena",
+    "subpath": "skills/arena",
+    "branch": null
+  }
+}

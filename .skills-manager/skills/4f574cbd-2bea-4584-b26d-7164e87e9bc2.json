@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f574cbd-2bea-4584-b26d-7164e87e9bc2",
+  "path": "principal-engineering",
+  "path_key": "principal-engineering",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/principal-engineering",
+    "subpath": "plugins/principal-engineer/skills/principal-engineering",
+    "branch": null
+  }
+}

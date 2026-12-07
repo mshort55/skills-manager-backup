@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4965bc1-e1e6-498b-b28a-b849e8adcefa",
+  "path": "diagramming-processes",
+  "path_key": "diagramming-processes",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/diagramming-processes",
+    "subpath": "plugins/technical-writer/skills/diagramming-processes",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "084f427b-93a3-414d-abcc-5c83d2aa9616",
+  "path": "competitor-profiling",
+  "path_key": "competitor-profiling",
+  "enabled": true,
+  "tags": [
+    "Marketing"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "coreyhaines31/marketingskills/competitor-profiling",
+    "subpath": "skills/competitor-profiling",
+    "branch": null
+  }
+}

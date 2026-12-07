@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "2ff9301c-77a6-40c5-8887-82f246c700cf",
+  "name": "PStack",
+  "description": null,
+  "icon": "flask-conical",
+  "sort_order": 999
+}

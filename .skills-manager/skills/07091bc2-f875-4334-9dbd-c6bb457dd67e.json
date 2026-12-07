@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "07091bc2-f875-4334-9dbd-c6bb457dd67e",
+  "path": "writing-changelogs",
+  "path_key": "writing-changelogs",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/writing-changelogs",
+    "subpath": "plugins/technical-writer/skills/writing-changelogs",
+    "branch": null
+  }
+}

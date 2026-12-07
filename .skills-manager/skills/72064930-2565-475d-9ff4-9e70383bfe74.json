@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "72064930-2565-475d-9ff4-9e70383bfe74",
+  "path": "principle-attack-the-premise",
+  "path_key": "principle-attack-the-premise",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-attack-the-premise",
+    "subpath": "skills/principle-attack-the-premise",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2814480-86ee-4fbd-a53d-d51e2a92b2b4",
+  "path": "create-verification-skill",
+  "path_key": "create-verification-skill",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/create-verification-skill",
+    "subpath": "skills/create-verification-skill",
+    "branch": null
+  }
+}

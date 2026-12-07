@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ce7f351-1ea0-428a-8e40-3e4a9bddc718",
+  "path": "reflect",
+  "path_key": "reflect",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/reflect",
+    "subpath": "skills/reflect",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "93c8c142-fedc-4065-b848-11eb76c444cf",
+  "path": "technical-writing-2",
+  "path_key": "technical-writing-2",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/technical-writing",
+    "subpath": "skills/technical-writing",
+    "branch": null
+  }
+}

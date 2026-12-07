@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "d2f1168e-3e05-4fa7-b4e4-a0ba836d1ccb",
+  "path": "principle-foundational-thinking",
+  "path_key": "principle-foundational-thinking",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-foundational-thinking",
+    "subpath": "skills/principle-foundational-thinking",
+    "branch": null
+  }
+}

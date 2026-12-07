@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "d082f850-3345-4ccb-bd2b-67923b0b647f",
+  "path": "verifying-before-done",
+  "path_key": "verifying-before-done",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/verifying-before-done",
+    "subpath": "plugins/principal-engineer/skills/verifying-before-done",
+    "branch": null
+  }
+}

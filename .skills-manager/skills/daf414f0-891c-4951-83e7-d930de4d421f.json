@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "daf414f0-891c-4951-83e7-d930de4d421f",
+  "path": "critique-argument",
+  "path_key": "critique-argument",
+  "enabled": true,
+  "tags": [
+    "Critique"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

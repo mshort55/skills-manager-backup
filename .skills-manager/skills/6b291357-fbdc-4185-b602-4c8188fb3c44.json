@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b291357-fbdc-4185-b602-4c8188fb3c44",
+  "path": "sharpen",
+  "path_key": "sharpen",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/sharpen",
+    "subpath": "skills/sharpen",
+    "branch": null
+  }
+}

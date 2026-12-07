@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4961321-ec2b-4b8f-b41d-31990c9b8114",
+  "path": "principle-model-the-domain",
+  "path_key": "principle-model-the-domain",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-model-the-domain",
+    "subpath": "skills/principle-model-the-domain",
+    "branch": null
+  }
+}

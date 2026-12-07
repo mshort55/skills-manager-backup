@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "22ed9556-d87c-43e2-bce3-bdc831bae3d7",
+  "path": "interrogate",
+  "path_key": "interrogate",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/interrogate",
+    "subpath": "skills/interrogate",
+    "branch": null
+  }
+}

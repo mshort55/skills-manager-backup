@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "72e7e5d8-a9b8-4798-9b4c-80b877123bdc",
+  "path": "maintain-verification-skill",
+  "path_key": "maintain-verification-skill",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/maintain-verification-skill",
+    "subpath": "skills/maintain-verification-skill",
+    "branch": null
+  }
+}

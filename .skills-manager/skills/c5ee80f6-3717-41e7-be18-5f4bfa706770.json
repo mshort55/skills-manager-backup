@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5ee80f6-3717-41e7-be18-5f4bfa706770",
+  "path": "principle-minimize-reader-load",
+  "path_key": "principle-minimize-reader-load",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/principle-minimize-reader-load",
+    "subpath": "skills/principle-minimize-reader-load",
+    "branch": null
+  }
+}

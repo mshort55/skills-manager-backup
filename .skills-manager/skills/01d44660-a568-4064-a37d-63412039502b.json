@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "01d44660-a568-4064-a37d-63412039502b",
+  "path": "recall",
+  "path_key": "recall",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/recall",
+    "subpath": "skills/recall",
+    "branch": null
+  }
+}

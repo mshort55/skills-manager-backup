@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "76bbdb89-7646-4057-aeb2-9522ec30d02d",
+  "path": "scoping-changes",
+  "path_key": "scoping-changes",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/scoping-changes",
+    "subpath": "plugins/principal-engineer/skills/scoping-changes",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "fce514d7-b034-48bc-962e-65e70a5976dd",
+  "path": "technical-writing",
+  "path_key": "technical-writing",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/technical-writing",
+    "subpath": "plugins/technical-writer/skills/technical-writing",
+    "branch": null
+  }
+}

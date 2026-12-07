@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6eda514b-e2f3-450a-976c-6a49647a22e6",
+  "path": "why",
+  "path_key": "why",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/why",
+    "subpath": "skills/why",
+    "branch": null
+  }
+}

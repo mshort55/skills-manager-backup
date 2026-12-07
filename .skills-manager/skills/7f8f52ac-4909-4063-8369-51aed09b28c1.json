@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f8f52ac-4909-4063-8369-51aed09b28c1",
+  "path": "guarding-architecture",
+  "path_key": "guarding-architecture",
+  "enabled": true,
+  "tags": [
+    "Riekelt principle-engineer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/principal-engineer/guarding-architecture",
+    "subpath": "plugins/principal-engineer/skills/guarding-architecture",
+    "branch": null
+  }
+}

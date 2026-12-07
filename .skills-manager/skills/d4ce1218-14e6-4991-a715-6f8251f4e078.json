@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4ce1218-14e6-4991-a715-6f8251f4e078",
+  "path": "statechart",
+  "path_key": "statechart",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/statechart",
+    "subpath": "skills/statechart",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "5355a6df-c6be-4ce9-9c7a-19565b0f183a",
+  "path": "implement",
+  "path_key": "implement",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/implement",
+    "subpath": "skills/engineering/implement",
+    "branch": null
+  }
+}

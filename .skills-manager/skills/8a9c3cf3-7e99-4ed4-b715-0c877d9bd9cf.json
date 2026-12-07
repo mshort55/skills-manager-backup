@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a9c3cf3-7e99-4ed4-b715-0c877d9bd9cf",
+  "path": "no-comments",
+  "path_key": "no-comments",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/no-comments",
+    "subpath": "skills/no-comments",
+    "branch": null
+  }
+}

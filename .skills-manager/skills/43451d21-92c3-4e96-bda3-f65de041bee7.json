@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "43451d21-92c3-4e96-bda3-f65de041bee7",
+  "path": "architect",
+  "path_key": "architect",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/architect",
+    "subpath": "skills/architect",
+    "branch": null
+  }
+}

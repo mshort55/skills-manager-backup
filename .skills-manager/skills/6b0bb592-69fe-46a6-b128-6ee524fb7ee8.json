@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b0bb592-69fe-46a6-b128-6ee524fb7ee8",
+  "path": "code-review",
+  "path_key": "code-review",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/code-review",
+    "subpath": "skills/engineering/code-review",
+    "branch": null
+  }
+}

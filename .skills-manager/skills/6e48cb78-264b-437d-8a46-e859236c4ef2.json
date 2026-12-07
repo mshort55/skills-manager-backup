@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "6e48cb78-264b-437d-8a46-e859236c4ef2",
+  "path": "prototype",
+  "path_key": "prototype",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/prototype",
+    "subpath": "skills/engineering/prototype",
+    "branch": null
+  }
+}

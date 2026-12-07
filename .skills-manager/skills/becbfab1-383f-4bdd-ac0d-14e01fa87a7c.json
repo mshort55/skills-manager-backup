@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "becbfab1-383f-4bdd-ac0d-14e01fa87a7c",
+  "path": "retro",
+  "path_key": "retro",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/retro",
+    "subpath": "skills/engineering/retro",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "79cd7264-0eeb-4ad4-8ade-9358c485aebd",
+  "path": "reframe",
+  "path_key": "reframe",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/reframe",
+    "subpath": "skills/reframe",
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "3865ce08-6822-4055-bdda-cf3ea19ff844",
+  "path": "codebase-design",
+  "path_key": "codebase-design",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/codebase-design",
+    "subpath": "skills/engineering/codebase-design",
+    "branch": null
+  }
+}

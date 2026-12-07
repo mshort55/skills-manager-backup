@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0b6da8f-be24-42eb-aab4-aede19367fc6",
+  "path": "benchmark-checklist",
+  "path_key": "benchmark-checklist",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/benchmark-checklist",
+    "subpath": "skills/benchmark-checklist",
+    "branch": null
+  }
+}

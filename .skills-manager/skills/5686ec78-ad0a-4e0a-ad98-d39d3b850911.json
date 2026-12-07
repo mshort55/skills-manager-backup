@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "5686ec78-ad0a-4e0a-ad98-d39d3b850911",
+  "path": "critique-docs",
+  "path_key": "critique-docs",
+  "enabled": true,
+  "tags": [
+    "Critique"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

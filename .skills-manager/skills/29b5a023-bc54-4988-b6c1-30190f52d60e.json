@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "29b5a023-bc54-4988-b6c1-30190f52d60e",
+  "path": "recording-decisions",
+  "path_key": "recording-decisions",
+  "enabled": true,
+  "tags": [
+    "Riekelt technical-writer"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "riekelt/technical-writer/recording-decisions",
+    "subpath": "plugins/technical-writer/skills/recording-decisions",
+    "branch": null
+  }
+}

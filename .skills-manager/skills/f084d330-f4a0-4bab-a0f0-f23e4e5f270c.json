@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f084d330-f4a0-4bab-a0f0-f23e4e5f270c",
+  "path": "diagnosing-bugs",
+  "path_key": "diagnosing-bugs",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/diagnosing-bugs",
+    "subpath": "skills/engineering/diagnosing-bugs",
+    "branch": null
+  }
+}

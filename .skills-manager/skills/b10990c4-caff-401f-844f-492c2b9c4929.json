@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b10990c4-caff-401f-844f-492c2b9c4929",
+  "path": "ketchup",
+  "path_key": "ketchup",
+  "enabled": true,
+  "tags": [
+    "PStack"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "backnotprop/pstack/ketchup",
+    "subpath": "skills/ketchup",
+    "branch": null
+  }
+}

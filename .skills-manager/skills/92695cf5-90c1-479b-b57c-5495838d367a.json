@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "92695cf5-90c1-479b-b57c-5495838d367a",
+  "path": "git-guardrails-claude-code",
+  "path_key": "git-guardrails-claude-code",
+  "enabled": true,
+  "tags": [
+    "AI Hero"
+  ],
+  "source": {
+    "type": "skillssh",
+    "ref": "mattpocock/skills/git-guardrails-claude-code",
+    "subpath": "skills/misc/git-guardrails-claude-code",
+    "branch": null
+  }
+}
